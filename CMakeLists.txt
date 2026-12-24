@@ -163,7 +163,7 @@ if (CFITSIO_FOUND)
 endif()
 
 if (CGAL_FOUND)
-  find_package(Boost REQUIRED COMPONENTS thread system)
+  find_package(Boost REQUIRED COMPONENTS thread)
 endif()
 
 MACRO(LIST_LENGTH var)
